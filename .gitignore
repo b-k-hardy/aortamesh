@@ -15,3 +15,6 @@ wheels/
 # example outputs
 preview/
 mesh/
+
+# data
+data/
