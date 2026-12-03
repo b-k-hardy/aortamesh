@@ -1,7 +1,7 @@
 [project]
 name = "aortamesh"
 version = "0.1.0"
-description = "Add your description here"
+description = "Package to create patient-specific fluid meshes for healthy aortas using exports from 3D Slicer. Note that anything topologically homeomorphic to a healthy aorta is supported (coarctation, aneurysm, etc.), but not something like TBAD."
 readme = "README.md"
 authors = [
     { name = "Brandon Hardy", email = "59355744+b-k-hardy@users.noreply.github.com" },
@@ -24,9 +24,4 @@ requires = ["uv_build>=0.13.9,<0.14.0"]
 build-backend = "uv_build"
 
 [dependency-groups]
-dev = [
-    "jupyter>=1.1.1",
-    "pre-commit>=4.7.0",
-    "pytest>=9.2.0",
-    "ruff>=0.17.6",
-]
+dev = ["jupyter>=1.1.1", "pre-commit>=4.7.0", "pytest>=9.2.0", "ruff>=0.17.6"]
