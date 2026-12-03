@@ -1,6 +1,6 @@
 [project]
 name = "aortamesh"
-version = "0.1.1"
+version = "0.1.2"
 description = "Package to create patient-specific fluid meshes for healthy aortas using exports from 3D Slicer. Note that anything topologically homeomorphic to a healthy aorta is supported (coarctation, aneurysm, etc.), but not something like TBAD."
 readme = "README.md"
 authors = [
