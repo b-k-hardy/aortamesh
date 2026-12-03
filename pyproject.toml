@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Brandon Hardy", email = "59355744+b-k-hardy@users.noreply.github.com" },
 ]
-requires-python = "==3.14"
+requires-python = "==3.14.*"
 dependencies = [
     "gmsh>=4.15.2",
     "h5py>=3.16.0",
